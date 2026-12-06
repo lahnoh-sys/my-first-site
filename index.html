@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя перша візитка</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        .card {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            max-width: 500px;
+            width: 100%;
+        }
+        h1 {
+            color: #1a202c;
+            margin-top: 0;
+            margin-bottom: 5px;
+            font-size: 28px;
+        }
+        h3 {
+            color: #4a5568;
+            margin-top: 0;
+            margin-bottom: 20px;
+            font-weight: 500;
+            font-size: 18px;
+        }
+        p {
+            line-height: 1.6;
+            color: #2d3748;
+            margin-bottom: 25px;
+        }
+        .links-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #1a202c;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        a {
+            display: block;
+            padding: 10px 15px;
+            background-color: #f7fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            color: #3182ce;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+        a:hover {
+            background-color: #ebf8ff;
+            border-color: #3182ce;
+            transform: translateX(5px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- Заголовок: твоє прізвище та ім'я -->
+        <h1>Петренко Іван</h1>
+        
+        <!-- Підзаголовок -->
+        <h3>Учень 11 класу</h3>
+        
+        <!-- 2-3 речення про себе -->
+        <p>
+            Привіт! Я захоплююся веброзробкою, сучасними технологіями та графічним дизайном. У вільний час люблю грати у баскетбол та вивчати англійську мову. У майбутньому планую вступати на ІТ-спеціальність.
+        </p>
+
+        <div class="links-title">Корисні сайти для навчання:</div>
+        
+        <!-- Список із 3 корисних сайтів -->
+        <ul>
+            <li><a href="https://prometheus.org.ua/" target="_blank">🎓 Prometheus — безкоштовні онлайн-курси</a></li>
+            <li><a href="https://naurok.com.ua/" target="_blank">📚 На Урок — тести та матеріали до школи</a></li>
+            <li><a href="https://www.w3schools.com/" target="_blank">💻 W3Schools — довідник зі створення сайтів</a></li>
+        </ul>
+    </div>
+
+</body>
+</html>
